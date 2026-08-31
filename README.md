@@ -1,5 +1,7 @@
+
+
 # mytube
-a video sharing system base on docker and clipbucket
+a video sharing system based on docker and clipbucket
 
 基于docker和 [clipbucket](http://clip-bucket.com/) 的视频分享系统,其实就是把clipbucket安装在docker上，并做了汉化和修改。
 
